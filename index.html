@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<!--
+A&D Bros Construction, Moses Lake WA. Spec demo by Foresight Productions.
+Idea: the ampersand is the business. Every customer says "oh, and one more thing", and the brothers keep saying yes. The name on the page has to make room each time.
+Motion verb: add.
+Signature moment: A & D stands on the screen. Another giant & lands on it, with a real job showing through the letter, and the whole name shuffles over to fit it in. Then another, until it reads A &&&&&& D.
+Material: die-cut letters from their own logo, plywood, siding, blue tape.
+Helps the business: the page answers "do you also do..." before anyone asks, and turns a list of small jobs into one described project instead of five separate calls.
+Fonts: Alatsi for the voice, Alata for reading.
+Color strategy: drenched. Logo orange owns the opening and the end; navy is the ink; siding blue and sheathing yellow hold the useful parts.
+Palette: orange oklch(.745 .16 57), navy oklch(.265 .062 258), siding blue oklch(.87 .042 232), sheathing oklch(.885 .098 88), pale oklch(.972 .012 232).
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Framing, siding, floors and remodels in Moses Lake | A&amp;D Bros</title>
+<meta name="description" content="A&amp;D Bros Construction in Moses Lake: framing, siding, floors, kitchens, trim and one more thing. Add up your list and get a free estimate. (509) 855-3751.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#f08f3e">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="A&amp;D Bros Construction">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://foresight-productions.github.io/fp-demo-adbros/">
+<meta property="og:title" content="Framing, siding, floors and remodels in Moses Lake | A&amp;D Bros">
+<meta property="og:description" content="A&amp;D Bros Construction in Moses Lake: framing, siding, floors, kitchens, trim and one more thing. Add up your list and get a free estimate. (509) 855-3751.">
+<meta property="og:image" content="https://foresight-productions.github.io/fp-demo-adbros/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The letters A and D with six ampersands between them, each showing a real job">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Framing, siding, floors and remodels in Moses Lake | A&amp;D Bros">
+<meta name="twitter:description" content="A&amp;D Bros Construction in Moses Lake: framing, siding, floors, kitchens, trim and one more thing. Add up your list and get a free estimate. (509) 855-3751.">
+<meta name="twitter:image" content="https://foresight-productions.github.io/fp-demo-adbros/assets/og.jpg">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="preload" href="assets/alatsi.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/alata.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/page.css">
+<link rel="preload" href="assets/a-framing.avif" as="image" type="image/avif">
+<script>document.documentElement.className=matchMedia('(prefers-reduced-motion:reduce)').matches?'js':'js cine'</script>
+<style>
+/* ---------- adding ---------- */
+.add{position:relative;background:var(--or)}
+.stage{position:relative;overflow:hidden;overflow:clip}
+.say{position:relative;z-index:9;padding:clamp(100px,16svh,170px) var(--pad) 2rem}
+h1{font-size:min(12.2vw,27svh);line-height:.83;letter-spacing:-.03em}h1 i{font-style:normal;color:var(--pale)}
+.say p{font-size:clamp(1.2rem,1.7vw,1.65rem);line-height:1.35;max-width:21em;margin:1.5rem 0 1.2rem}
+.wall{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem 3vw;padding:1rem var(--pad) 4rem}
+.t{--w:100%;position:relative;width:var(--w);margin:0;text-align:center}
+.t span{position:relative;display:block;aspect-ratio:1244/1612;background:center/100% 100% no-repeat}
+.t.am span{background-image:url(assets/amp-edge.svg)}.t.la span{background-image:url(assets/a.svg)}.t.ld span{background-image:url(assets/d.svg)}
+.t picture{position:absolute;inset:0;-webkit-mask:url(assets/amp.svg) center/100% 100% no-repeat;mask:url(assets/amp.svg) center/100% 100% no-repeat}.t img{width:100%;height:100%;object-fit:cover;display:block}
+.t figcaption{font:400 calc(var(--f,1.6rem))/1 Alatsi,fa,sans-serif;white-space:nowrap;height:1.35em;display:grid;place-items:center}
+.cine .add{height:350svh}.cine .stage{position:sticky;top:0;height:100svh;min-height:560px}
+.cine .wall{display:block;padding:0}.cine .say{position:absolute;inset:0 0 auto}
+.cine .t{position:absolute;left:0;top:0;--h:58svh;--w:calc(var(--h)/1.52);--f:calc(var(--w)*.165);width:var(--w);visibility:hidden}
+.cine .am{z-index:1}
+.cine .t.first{visibility:visible;transform:translate(61vw,14svh) rotate(7deg) scale(1.62);transform-origin:0 0}
+@media (max-aspect-ratio:1/1){
+ h1{font-size:min(20.5vw,13svh);line-height:.86}.say{padding-top:92px}.say p{margin:1rem 0 1rem;max-width:19em}.say .acts{gap:.6rem 1rem}.say .btn{padding:0 1.15rem}.say .call{font-size:1.18rem}
+ .wall{grid-template-columns:repeat(2,1fr);gap:1.4rem 1.2rem}
+ .cine .t.first{transform:translate(31vw,64svh) rotate(8deg) scale(1.18)}
+}
+/* ---------- your list ---------- */
+.list{background:var(--sky);padding:var(--gap) var(--pad)}
+.we{font:400 clamp(2.05rem,4.3vw,4.5rem)/1.06 Alatsi,fa,sans-serif;letter-spacing:-.015em;margin:1.4rem 0 1.8rem;max-width:20em;min-height:2.12em;text-wrap:pretty}
+.we b{font-weight:400;color:oklch(.5 .15 45)}.we em{font-style:normal;opacity:.8}
+fieldset{border:0;margin:0;padding:0;min-width:0}legend{padding:0;font:400 1.3rem/1.3 Alatsi,fa,sans-serif;margin-bottom:.6rem}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem}.chips label{position:relative;cursor:pointer}.chips input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.chips span{display:flex;align-items:center;min-height:50px;padding:0 1.15rem;border:3px solid var(--nv);border-radius:12px;font:400 1.2rem/1 Alatsi,fa,sans-serif;white-space:nowrap;transition:transform .35s var(--e),background-color .15s}
+.chips input:checked+span{background:var(--nv);color:var(--pale);transform:rotate(-2deg) scale(1.04)}.chips label:has(:focus-visible){outline:3px solid var(--nv);outline-offset:4px;border-radius:12px}
+.more{display:grid;grid-template-columns:auto auto 1fr;gap:1.4rem 3.5vw;align-items:end;margin-top:2rem}.more .btn{justify-self:end}
+/* ---------- ta-da ---------- */
+.tada{background:var(--nv);color:var(--pale);padding:var(--gap) var(--pad);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:1.5rem 1.4rem;align-items:end}
+.tada img{display:block;width:100%;height:auto}.tada figure{overflow:hidden;border-radius:14px}
+.w1{grid-column:1/7;grid-row:1/3}.w2{grid-column:7/13;grid-row:2}
+.tt{grid-column:7/13;grid-row:1;align-self:start}.tt h2{font-size:clamp(5rem,13.4vw,13.5rem);line-height:.8;color:var(--or)}.tt p{margin-top:1.3rem;max-width:27em}
+.tada a,.ins li a{min-height:44px}
+/* ---------- inside ---------- */
+.ins{background:var(--osb);padding:var(--gap) var(--pad);display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,.62fr) minmax(0,1.2fr);gap:1.4rem;align-items:start}
+.ins figure{overflow:hidden;border-radius:14px}.ins figure img{display:block;width:100%;height:auto;aspect-ratio:3/4.6;object-fit:cover}.ins .f2{margin-top:5rem}
+.tx{padding-left:3.5vw}.tx>p{margin:1rem 0 1.6rem;max-width:26em}
+.tx ul{list-style:none;padding:0;border-bottom:3px solid var(--nv)}.tx li a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:.2rem 1.4rem;align-items:center;padding:.85rem 0;border-top:3px solid var(--nv);text-decoration:none}
+.tx li h3{font:400 clamp(1.6rem,2.1vw,2.2rem)/1 Alatsi,fa,sans-serif;transition:transform .35s var(--e);transform-origin:0 50%}.tx li span{font-size:1.02rem;line-height:1.35}
+@media (hover:hover){.tx li a:hover h3{transform:translateX(8px)}}
+/* ---------- questions ---------- */
+.ask{background:var(--sky);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:1.6rem 6vw;padding:var(--gap) var(--pad)}
+@media (max-width:1100px){.ins{grid-template-columns:1fr 1fr}.tx{grid-column:1/-1;grid-row:1;padding:0}.ins .f2{margin-top:0}.ins figure img{aspect-ratio:4/5}.more{grid-template-columns:auto 1fr}.more .btn{justify-self:start}}
+@media (max-width:768px){
+ .chips{gap:.5rem}.chips span{min-height:46px;padding:0 .9rem;font-size:1.1rem}.more{grid-template-columns:1fr;gap:1.2rem;margin-top:1.4rem}.more .btn{justify-self:stretch}
+ .tada{display:block}.tada figure{margin-top:1.3rem}.tt h2{font-size:30vw}.ask{grid-template-columns:1fr}
+ .tx li a{grid-template-columns:1fr;gap:.25rem}
+}
+
+/* the last ampersand: two lines, edge to edge */
+.go{gap:0 6vw;--w:calc(100vw - 2*var(--pad))}.go h2{grid-column:1/-1;font-size:calc(var(--w)/6.8);line-height:.92;white-space:nowrap}
+.go .big{grid-column:1/-1;font-size:calc(var(--w)/6.95);line-height:1;margin:.17em 0 clamp(1.6rem,5svh,3.2rem);text-decoration-thickness:.045em;text-underline-offset:.13em;padding-bottom:.12em}
+@media (max-width:768px){.go h2{font-size:calc(var(--w)/4.12)}.go h2 span{display:block}.go .ct{margin-bottom:1.4rem}}
+@media (max-width:768px){.go .big{margin-top:.42em}}
+@media (max-width:900px){.go .ct{margin-bottom:1.6rem}}
+</style>
+<link rel="canonical" href="https://foresight-productions.github.io/fp-demo-adbros/">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["Organization","LocalBusiness","GeneralContractor"],"@id":"https://foresight-productions.github.io/fp-demo-adbros/#business","name":"A&D Bros Construction","description":"A&D Bros Construction in Moses Lake: framing, siding, floors, kitchens, trim and one more thing. Add up your list and get a free estimate. (509) 855-3751.","url":"https://aanddbrosconstruction.com/","telephone":"+1-509-855-3751","email":"andbrosconstruction@gmail.com","image":"https://foresight-productions.github.io/fp-demo-adbros/assets/og.jpg","address":{"@type":"PostalAddress","addressLocality":"Moses Lake","addressRegion":"WA","addressCountry":"US"},"areaServed":[{"@type":"City","name":"Moses Lake","geo":{"@type":"GeoCoordinates","latitude":47.1301,"longitude":-119.2781}},"Grant County, Washington"],"makesOffer":[{"@type":"Offer","itemOffered":{"@id":"https://foresight-productions.github.io/fp-demo-adbros/#service-1"}},{"@type":"Offer","itemOffered":{"@id":"https://foresight-productions.github.io/fp-demo-adbros/#service-2"}},{"@type":"Offer","itemOffered":{"@id":"https://foresight-productions.github.io/fp-demo-adbros/#service-3"}},{"@type":"Offer","itemOffered":{"@id":"https://foresight-productions.github.io/fp-demo-adbros/#service-4"}},{"@type":"Offer","itemOffered":{"@id":"https://foresight-productions.github.io/fp-demo-adbros/#service-5"}}]},{"@type":"Service","@id":"https://foresight-productions.github.io/fp-demo-adbros/#service-1","name":"Framing and structural repair","description":"Framing for new homes, additions, decks and commercial spaces, and repair of water damaged beams and framing.","url":"https://foresight-productions.github.io/fp-demo-adbros/framing/","provider":{"@id":"https://foresight-productions.github.io/fp-demo-adbros/#business"}},{"@type":"Service","@id":"https://foresight-productions.github.io/fp-demo-adbros/#service-2","name":"Siding","description":"Siding installation and repair for houses and businesses.","url":"https://foresight-productions.github.io/fp-demo-adbros/siding/","provider":{"@id":"https://foresight-productions.github.io/fp-demo-adbros/#business"}},{"@type":"Service","@id":"https://foresight-productions.github.io/fp-demo-adbros/#service-3","name":"Flooring and stairs","description":"Hardwood, laminate, vinyl plank and tile, with subfloor repair.","url":"https://foresight-productions.github.io/fp-demo-adbros/floors/","provider":{"@id":"https://foresight-productions.github.io/fp-demo-adbros/#business"}},{"@type":"Service","@id":"https://foresight-productions.github.io/fp-demo-adbros/#service-4","name":"Kitchen and bathroom remodeling","description":"Cabinets, layout changes and finishes.","url":"https://foresight-productions.github.io/fp-demo-adbros/kitchens/","provider":{"@id":"https://foresight-productions.github.io/fp-demo-adbros/#business"}},{"@type":"Service","@id":"https://foresight-productions.github.io/fp-demo-adbros/#service-5","name":"General contracting","description":"New builds, additions and renovations, with crews, materials and schedule managed.","url":"https://foresight-productions.github.io/fp-demo-adbros/whole-job/","provider":{"@id":"https://foresight-productions.github.io/fp-demo-adbros/#business"}},{"@type":"WebSite","@id":"https://foresight-productions.github.io/fp-demo-adbros/#website","url":"https://foresight-productions.github.io/fp-demo-adbros/","name":"A&D Bros Construction","publisher":{"@id":"https://foresight-productions.github.io/fp-demo-adbros/#business"}},{"@type":"WebPage","@id":"https://foresight-productions.github.io/fp-demo-adbros/#page","url":"https://foresight-productions.github.io/fp-demo-adbros/","name":"Framing, siding, floors and remodels in Moses Lake | A&D Bros","description":"A&D Bros Construction in Moses Lake: framing, siding, floors, kitchens, trim and one more thing. Add up your list and get a free estimate. (509) 855-3751.","isPartOf":{"@id":"https://foresight-productions.github.io/fp-demo-adbros/#website"},"about":{"@id":"https://foresight-productions.github.io/fp-demo-adbros/#business"}},{"@type":"FAQPage","@id":"https://foresight-productions.github.io/fp-demo-adbros/#questions","mainEntity":[{"@type":"Question","name":"Is my job too small?","acceptedAnswer":{"@type":"Answer","text":"No. The work runs from minor repairs to full kitchen and bathroom remodels. If it is one door and one soft spot in the floor, put both on the list and get one estimate."}},{"@type":"Question","name":"What does an estimate cost?","acceptedAnswer":{"@type":"Answer","text":"Nothing. Estimates are free. We look at the job and give you a clear breakdown of the work, so you can see what each item on your list adds."}},{"@type":"Question","name":"Are you licensed and insured?","acceptedAnswer":{"@type":"Answer","text":"Yes, A&D Bros Construction is licensed and insured, and we follow local building codes."}},{"@type":"Question","name":"Who buys the materials?","acceptedAnswer":{"@type":"Answer","text":"We do. We handle the sourcing for your project. If you already picked a floor or a cabinet, tell us which one."}},{"@type":"Question","name":"Do you work on businesses too?","acceptedAnswer":{"@type":"Answer","text":"Yes. Office framing, interior renovations and structural repairs, planned around your hours so you can stay open."}},{"@type":"Question","name":"How far from Moses Lake do you go?","acceptedAnswer":{"@type":"Answer","text":"Moses Lake and the communities around it. If you are not sure you count, call and ask."}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#list">Skip to your list</a>
+<header><nav id="nav" aria-label="Main"><a class="brand" href="#top">A&amp;D Bros Construction</a><div class="nav-links" id="menu"><a href="#list">Your list</a><a href="#work">The work</a><a href="#ask">Questions</a><a href="about/">About</a><a class="tel" href="tel:+15098553751">(509) 855-3751</a></div><button class="nav-toggle" type="button" aria-label="Open menu" aria-controls="menu" aria-expanded="false"><span></span><span></span></button></nav></header>
+<main>
+<section class="add" id="top" aria-label="What A and D Bros build"><div class="stage">
+<div class="say"><h1>Oh, <i>&amp;</i> one more thing.</h1>
+<p>A&amp;D Bros Construction frames it, sides it, trims it out and lays the floor. Moses Lake and nearby.</p><div class="acts"><a class="btn" href="#list">Add up your list</a><a class="call" href="tel:+15098553751">(509) 855-3751</a></div></div>
+<div class="wall"><figure class="t la" aria-hidden="true"><span></span><figcaption></figcaption></figure><figure class="t am first"><span><picture><source type="image/avif" srcset="assets/a-framing.avif"><img src="assets/a-framing.webp" width="602" height="780" fetchpriority="high" alt="Plywood sheathed gables of a new house"></picture></span><figcaption>framing</figcaption></figure><figure class="t am"><span><picture><source type="image/avif" srcset="assets/a-siding.avif"><img src="assets/a-siding.webp" width="900" height="1166" loading="lazy" decoding="async" alt="Lap siding going up over house wrap, seen along a scaffold"></picture></span><figcaption>siding</figcaption></figure><figure class="t am"><span><picture><source type="image/avif" srcset="assets/a-stairs.avif"><img src="assets/a-stairs.webp" width="768" height="995" loading="lazy" decoding="async" alt="A stair covered in gray plank flooring with blue tape on it"></picture></span><figcaption>stairs</figcaption></figure><figure class="t am"><span><picture><source type="image/avif" srcset="assets/a-floors.avif"><img src="assets/a-floors.webp" width="800" height="1037" loading="lazy" decoding="async" alt="Plank floor running through a doorway"></picture></span><figcaption>floors</figcaption></figure><figure class="t am"><span><picture><source type="image/avif" srcset="assets/a-closets.avif"><img src="assets/a-closets.webp" width="820" height="1063" loading="lazy" decoding="async" alt="A closet with new shelves and rods"></picture></span><figcaption>closets</figcaption></figure><figure class="t am" data-small=1><span><picture><source type="image/avif" srcset="assets/a-porches.avif"><img src="assets/a-porches.webp" width="463" height="600" loading="lazy" decoding="async" alt="A covered patio with ceiling fans"></picture></span><figcaption>porches</figcaption></figure><figure class="t ld" aria-hidden="true"><span></span><figcaption></figcaption></figure></div>
+</div></section>
+
+<section class="list" id="list" aria-labelledby="lh"><h2 id="lh">What’s on your list?</h2>
+<p class="we" aria-live="polite">We need <em>siding &amp; a closet &amp; that one stair, and…</em></p>
+<fieldset id="jobs"><legend>Tap what applies. Nothing is too small to add.</legend><div class="chips"><label><input type="checkbox" name="j" value="framing"><span>Framing</span></label><label><input type="checkbox" name="j" value="siding"><span>Siding</span></label><label><input type="checkbox" name="j" value="new floors"><span>New floors</span></label><label><input type="checkbox" name="j" value="stairs"><span>Stairs</span></label><label><input type="checkbox" name="j" value="a kitchen"><span>A kitchen</span></label><label><input type="checkbox" name="j" value="a bathroom"><span>A bathroom</span></label><label><input type="checkbox" name="j" value="a closet"><span>A closet</span></label><label><input type="checkbox" name="j" value="trim"><span>Trim</span></label><label><input type="checkbox" name="j" value="door and window framing"><span>Doors and windows</span></label><label><input type="checkbox" name="j" value="a deck"><span>A deck</span></label><label><input type="checkbox" name="j" value="an addition"><span>An addition</span></label><label><input type="checkbox" name="j" value="rot fixed"><span>Rot fixed</span></label><label><input type="checkbox" name="j" value="one more thing"><span>One more thing</span></label></div></fieldset>
+<div class="more"><fieldset><legend>It is</legend><div class="chips"><label><input type="radio" name="pl" value="a house"><span>A house</span></label><label><input type="radio" name="pl" value="a business"><span>A business</span></label></div></fieldset>
+<fieldset><legend>And when?</legend><div class="chips"><label><input type="radio" name="wh" value="The sooner the better"><span>Soon</span></label><label><input type="radio" name="wh" value="Some time this year"><span>This year</span></label><label><input type="radio" name="wh" value="We are just asking for now"><span>Just asking</span></label></div></fieldset>
+<a class="btn" id="put" href="#go">Send the whole list</a></div>
+</section>
+
+<section class="tada" aria-labelledby="th"><div class="tt"><h2 id="th">Ta-da.</h2><p>First photo: house wrap on, windows in, siding started at the garage. Second photo: siding up to the gable, and one of the crew out in the mud to take a bow.</p><p><a href="siding/">What goes on under your siding</a></p></div>
+<figure class="w1"><picture><source type="image/avif" srcset="assets/wrapped.avif"><img src="assets/wrapped.webp" width="840" height="840" loading="lazy" decoding="async" alt="The front of a two story house in white house wrap, with a ladder up to the staging and the first siding around the garage doors"></picture></figure>
+<figure class="w2"><picture><source type="image/avif" srcset="assets/sided.avif"><img src="assets/sided.webp" width="900" height="790" loading="lazy" decoding="async" alt="The hillside house with its siding on and a man in front of it with both arms in the air"></picture></figure>
+</section>
+
+<section class="ins" id="work" aria-labelledby="ih"><figure><picture><source type="image/avif" srcset="assets/stairs.avif"><img src="assets/stairs.webp" width="768" height="1024" loading="lazy" decoding="async" alt="Gray plank stairs with strips of blue tape still holding the edges"></picture></figure><figure class="f2"><picture><source type="image/avif" srcset="assets/floors.avif"><img src="assets/floors.webp" width="1100" height="1467" loading="lazy" decoding="async" alt="Plank floor running through a white cased doorway into a walk in closet"></picture></figure>
+<div class="tx"><h2 id="ih">The inside counts too.</h2><p>Stairs with the blue tape still on. A plank floor that goes through the doorway and does not stop at it.</p>
+<ul><li><a href="framing/"><h3>&amp; framing</h3><span>New homes, additions and repairs to the parts that hold a house up.</span></a></li><li><a href="siding/"><h3>&amp; siding</h3><span>Over the wrap, around the windows, tight at the corners.</span></a></li><li><a href="floors/"><h3>&amp; floors &amp; stairs</h3><span>Hardwood, laminate, vinyl plank and tile, on a subfloor that is right first.</span></a></li><li><a href="kitchens/"><h3>&amp; kitchens &amp; baths</h3><span>Cabinets, layout and finishes.</span></a></li><li><a href="whole-job/"><h3>&amp; the whole job</h3><span>One contractor for the crews, the materials and the calendar.</span></a></li></ul></div>
+</section>
+
+<section class="ask" id="ask" aria-labelledby="ah"><h2 id="ah">Asked every time.</h2><div>
+<details class="qa"><summary>Is my job too small?</summary><p>No. The work runs from minor repairs to full kitchen and bathroom remodels. If it is one door and one soft spot in the floor, put both on the list and get one estimate.</p></details>
+<details class="qa"><summary>What does an estimate cost?</summary><p>Nothing. Estimates are free. We look at the job and give you a clear breakdown of the work, so you can see what each item on your list adds.</p></details>
+<details class="qa"><summary>Are you licensed and insured?</summary><p>Yes, A&amp;D Bros Construction is licensed and insured, and we follow local building codes.</p></details>
+<details class="qa"><summary>Who buys the materials?</summary><p>We do. We handle the sourcing for your project. If you already picked a floor or a cabinet, tell us which one.</p></details>
+<details class="qa"><summary>Do you work on businesses too?</summary><p>Yes. Office framing, interior renovations and structural repairs, planned around your hours so you can stay open.</p></details>
+<details class="qa"><summary>How far from Moses Lake do you go?</summary><p>Moses Lake and the communities around it. If you are not sure you count, call and ask.</p></details>
+</div></section>
+
+<section class="go" id="go" aria-labelledby="gh"><h2 id="gh">&amp; one last <span>thing.</span></h2><a class="big" href="tel:+15098553751">(509) 855-3751</a>
+<div class="ct"><p><a href="mailto:andbrosconstruction@gmail.com">andbrosconstruction@gmail.com</a></p><p>Moses Lake, WA. Free estimates for houses and businesses.</p></div>
+<form novalidate><label>Your name<input name="name" autocomplete="name"></label><label>Phone or email<input name="reach" autocomplete="tel"></label><label>Your list, and where it is<textarea name="msg" rows="5"></textarea></label><button class="btn" type="submit">Ask for a free estimate</button><p class="note" role="status"></p></form></section>
+</main>
+<footer class="foot"><p>A&amp;D Bros Construction. Moses Lake, WA, and the communities around it.</p><p><a href="#list">Your list</a><a href="about/">About</a><a href="#top">Back to the top</a></p></footer>
+<div class="bar off"><a href="tel:+15098553751">Call (509) 855-3751</a><a href="#go">Message</a></div>
+<script defer src="assets/lib/gsap.min.js"></script><script defer src="assets/lib/ScrollTrigger.min.js"></script><script defer src="assets/site.js"></script>
+<script>
+addEventListener('DOMContentLoaded',()=>{
+ const R=document.documentElement,$=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)];
+ /* adding: the page makes room for one more, again and again */
+ if(R.classList.contains('cine')){if(!window.gsap||!window.ScrollTrigger)R.classList.remove('cine');else{
+  gsap.registerPlugin(ScrollTrigger);ScrollTrigger.config({ignoreMobileResize:true});
+  const A=$('.la'),Z=$('.ld'),P=$$('.am'),st=$('.stage'),RATIO=1.52;
+  const dim=()=>{const W=st.clientWidth,H=st.clientHeight,wide=W>=H,top=62,bot=innerWidth<=768?56:0;return{W,H:H-top-bot,top,wide,b:P[0].offsetHeight}};
+  /* where the i-th of n letters sits when there are k ampersands on the wall */
+  const spot=(k,i)=>{const d=dim(),n=k+2,cx=(x,y,h)=>({x:x*d.W,y:d.top+y*d.H,s:h/d.b});
+   if(k==1&&!d.wide)return[cx(.25,.23,d.H*.4),cx(.5,.51,d.H*.5),cx(.8,.83,d.H*.36)][i];
+   const c=d.wide?(k<3?n:k<5?3:4):2,r=Math.ceil(n/c),q=(i==n-1)?c*r-1:i,w=d.W*(d.wide?.94:.97)/c,h=d.H*.97/r,t=Math.min(h*1.0,w*.92*RATIO);
+   return{x:(d.W-w*c)/2+w*(q%c+.5),y:d.top+d.H*.015+h*((q/c|0)+.5),s:t/d.b}};
+  const to=(k,i,r)=>({x:()=>spot(k,i).x,y:()=>spot(k,i).y,scale:()=>spot(k,i).s,rotation:r});
+  const tilt=[-3,2.5,-2,3,-2.5,2],start=()=>{const d=dim();return d.wide?{x:d.W*.81,y:d.top+d.H*.62,s:d.H*1.18/d.b,r:7}:{x:d.W*.64,y:d.top+d.H*1.0,s:d.H*.84/d.b,r:8}};
+  const big=e=>()=>{const d=dim();return d.H*(e.dataset.small&&d.wide?.84:d.wide?1.14:1.02)/d.b};
+  gsap.set('.t',{xPercent:-50,yPercent:-50,transformOrigin:'50% 50%',autoAlpha:1});
+  const t=gsap.timeline({defaults:{ease:'power2.inOut'},scrollTrigger:{trigger:'#top',start:'top top',end:'bottom bottom',scrub:.35,invalidateOnRefresh:true}});
+  t.to('.say',{y:()=>-innerHeight*.9,duration:.8,ease:'power1.in'},.1);
+  t.fromTo(P[0],{x:()=>start().x,y:()=>start().y,scale:()=>start().s,rotation:()=>start().r},{...to(1,1,-3),duration:.9},.1);
+  t.fromTo(A,{x:()=>spot(1,0).x,y:()=>-dim().b,scale:()=>spot(1,0).s,rotation:-14},{y:()=>spot(1,0).y,rotation:0,duration:.6,ease:'back.out(1.3)'},.6);
+  t.fromTo(Z,{x:()=>spot(1,2).x,y:()=>dim().H+62+dim().b,scale:()=>spot(1,2).s,rotation:14},{y:()=>spot(1,2).y,rotation:0,duration:.6,ease:'back.out(1.3)'},.75);
+  for(let k=2;k<=P.length;k++){const e=P[k-1],T=1.55+(k-2),s=k%2?1:-1;
+   t.fromTo(e,{x:()=>dim().W*(.5+s*.25),y:()=>dim().H*1.9,scale:big(e),rotation:s*22},{x:()=>dim().W*.5,y:()=>dim().top+dim().H*.53,rotation:s*5,duration:.42,ease:'power2.out'},T);
+   t.to(e,{...to(k,k,tilt[k-1]),duration:.46},T+.5);
+   t.to(A,{...to(k,0,0),duration:.5},T+.42);t.to(Z,{...to(k,k+1,0),duration:.5},T+.42);
+   for(let i=1;i<k;i++)t.to(P[i-1],{...to(k,i,tilt[i-1]),duration:.5},T+.42)}
+  t.to({},{duration:.75});
+  document.fonts.ready.then(()=>ScrollTrigger.refresh());
+  st.addEventListener('focusin',()=>{if(scrollY>innerHeight*.3&&scrollY<$('#top').offsetHeight)scrollTo({top:0,behavior:'instant'})})}}
+ /* your list: the sentence is the message */
+ const we=$('.we'),base=we.innerHTML,got=[];
+ $('#jobs').addEventListener('change',e=>{const v=e.target.value,i=got.indexOf(v);e.target.checked?got.push(v):i>-1&&got.splice(i,1);
+  if(!got.length){we.innerHTML=base;return}we.textContent='We need ';got.forEach((g,n)=>{if(n){const b=document.createElement('b');b.textContent=' & ';we.append(b)}we.append(g)});we.append('.')});
+ const msg=$('[name=msg]');let auto='';
+ $('#put').addEventListener('click',()=>{const a=$('[name=pl]:checked'),s=$('[name=wh]:checked');if(!got.length&&!a&&!s)return;
+  const line=(got.length?'We need '+got.join(' & ')+'.':'I would like an estimate.')+(a?' It is '+a.value+'.':'')+(s?' '+s.value+'.':'');
+  msg.value=auto&&msg.value.startsWith(auto)?line+msg.value.slice(auto.length):line+(msg.value?'\n'+msg.value:'');auto=line});
+});
+</script>
+</body>
+</html>
